@@ -1,0 +1,9 @@
+{
+  "schema": [
+    "billing-app",
+    "support-app"
+  ],
+  "used": [
+    "billing-app"
+  ]
+}
